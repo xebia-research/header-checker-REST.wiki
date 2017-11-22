@@ -38,6 +38,7 @@ Cookie security		Secure,HttpOnly
 However SameSite is at the moment only available in Chrome and Opera.
 
 
+https://wordpress.org/plugins/http-headers/
 
 https://www.owasp.org/index.php/SecureFlag
 
@@ -87,6 +88,7 @@ Output:
 Expect-CT	max-age=86400, enforce, report-uri=”http://....com/ct-report
 
 
+https://wordpress.org/plugins/http-headers/
 
 https://scotthelme.co.uk/a-new-security-header-expect-ct/
 
