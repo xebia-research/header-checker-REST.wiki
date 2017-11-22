@@ -5,6 +5,7 @@ Chrome and IE have X-XSS-Protection, a header feature designed to defend against
 Output:
 
 X-Xss-Protection deny
+X-XSS-Protection: 1; mode=block
 
 
 # Content Security Policy (CSP)
