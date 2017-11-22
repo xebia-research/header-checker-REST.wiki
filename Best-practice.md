@@ -38,6 +38,23 @@ Cookie security		Secure,HttpOnly
 -SameSite helps defend against Cross-Origin Request Forgery attacks. This is an attack where a different website the user may be visiting inadvertently tricks them into making a request against your site. Generally people defend against this using CSRF tokens, a cookie marked as SameSite won’t be sent to a different site.
 However SameSite is at the moment only available in Chrome and Opera.
 
+At the moment there are two modes of Samesite:
+SameSite=Strict
+SameSite=Lax
+
+Strict
+Strict is the most robust protection and will probably protect against all CSRF-attacks. However it's far from user friendly because it [tries] to protect against CSRF that is in GET
+
+Lax
+The Lax  attribute solves the above issue by only stopping cookies to be sent cross-domain if it uses "dangerous" HTTP-methods, in this case POST.
+
+
+Output:
+
+Cookie security		SameSite
+
+
+https://chloe.re/2016/04/13/goodbye-csrf-samesite-to-the-rescue/
 
 https://wordpress.org/plugins/http-headers/
 
