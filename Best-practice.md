@@ -34,6 +34,7 @@ Output:
 Cookie security		Secure,HttpOnly
 
 
+
 -SameSite helps defend against Cross-Origin Request Forgery attacks. This is an attack where a different website the user may be visiting inadvertently tricks them into making a request against your site. Generally people defend against this using CSRF tokens, a cookie marked as SameSite won’t be sent to a different site.
 However SameSite is at the moment only available in Chrome and Opera.
 
