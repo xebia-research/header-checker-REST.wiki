@@ -86,7 +86,8 @@ Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 
 ## HTTP Public Key Pinning (HPKP) 
 Public-Key-Pins header instruct browsers which certificate to trust. When a browser meets the header for the first time, it will save that specific pinned certificate. This header helps prevent forged X.509 certificates and rogue attacks in case a certificate authority is compromised.
-HOWEVER(!) it is a risky header as many things can go wrong. If one pins the wrong certificate, loses the keys or some other issues arises, it can easily lock users outside a site.
+HOWEVER(!) it is a risky header as many things can go wrong. If one pins the wrong certificate, loses the keys or some other issues arises, it can easily lock users outside a site.  If you pin your site to one set of certificates and then have to deploy a new one, users who have seen the pin will be unable to access your site until the pin expires.
+-Because it's tricky to get right, HPKP is mostly used by a handful of high-profile, security-sensitive sites right now. If you decide to turn on HPKP, you should start with a very short max-age value and gradually increase it if you don't have any problems.
 
 Output:
 
@@ -107,3 +108,5 @@ https://www.owasp.org/index.php/Content_Security_Policy
 https://content-security-policy.com/
 
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Public_Key_Pinning
+
+https://developers.google.com/web/updates/2015/09/HPKP-reporting-with-chrome-46
