@@ -27,6 +27,13 @@ There are three different options for cookies:
 
 -HttpOnly, cannot be accessed from within JavaScript. So if there is an XSS flaw, attackers can’t immediately steal the cookies;
 
+
+Output:
+
+
+Cookie security		Secure,HttpOnly
+
+
 -SameSite helps defend against Cross-Origin Request Forgery attacks. This is an attack where a different website the user may be visiting inadvertently tricks them into making a request against your site. Generally people defend against this using CSRF tokens, a cookie marked as SameSite won’t be sent to a different site.
 However SameSite is at the moment only available in Chrome and Opera.
 
@@ -73,6 +80,12 @@ https://www.keycdn.com/blog/http-cache-headers/
 
 ## -Expect-ct.
 This is a new http header, that allows web host operators to instruct user agents to expect valid Signed Certificate Timestamps(SCTs) to be served on connections to these hosts. When configured in enforcement mode, user agents(UAs) will remember that hosts expect SCTs and will refuse connections that do not conform to the UA’s Certificate Transparency policy. When configured in report-only mode, UAs will report the lack of valid SCTs to a URI configured by the host, but will allow the connection. By turning on Expect-CT, web host operators can discover misconfigurations in their Certificate Transparency deployments and ensure that misused certificates accepted by UAs are discoverable in Certificate Transparency logs.
+
+
+Output:
+
+Expect-CT	max-age=86400, enforce, report-uri=”http://....com/ct-report
+
 
 
 https://scotthelme.co.uk/a-new-security-header-expect-ct/
