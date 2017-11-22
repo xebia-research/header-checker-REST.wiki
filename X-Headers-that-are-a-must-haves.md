@@ -88,7 +88,9 @@ Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 Public-Key-Pins header instruct browsers which certificate to trust. When a browser meets the header for the first time, it will save that specific pinned certificate. This header helps prevent forged X.509 certificates and rogue attacks in case a certificate authority is compromised.
 HOWEVER(!) it is a risky header as many things can go wrong. If one pins the wrong certificate, loses the keys or some other issues arises, it can easily lock users outside a site.
 
+Output:
 
+Public-Key-Pins: max-age=2592000; pin-sha256="E9CZ9INDbd+2eRQozYqqbQ2yXLVKB9+xcprMF+44U1g=";
 
 ## Appendix
 
