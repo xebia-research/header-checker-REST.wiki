@@ -28,6 +28,7 @@ https://www.oauth.com/oauth2-servers/access-tokens/access-token-response/
 A successful response could look like this:
 
 {
+
   "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6Ik5HVEZ2Z”
 
   "token_type": "Bearer",
