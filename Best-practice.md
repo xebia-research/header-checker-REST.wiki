@@ -8,7 +8,21 @@ When the owner of a website wants to have a lot of data for analyze with regards
 
 Output:
 
-Referer	http://......
+no-referrer
+
+no-referrer-when-downgrade
+
+origin
+
+origin-when-cross-origin
+
+same-origin
+
+strict-origin
+
+strict-origin-when-cross-origin
+
+unsafe-url
 
 
 
