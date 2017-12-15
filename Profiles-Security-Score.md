@@ -39,3 +39,35 @@ The scores for the headers is divide in four categories:
 | ------------- | - | - | - | - | - | - | -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security |Cookie security HttpOnly|Pragma| Cache-Control|  
 | medium| low | medium| low| low | low | high | high|
+
+# Mobile Profiles
+
+| Android webview | | | | | | | | | |
+| ------------- | - | - | - | - | - | - | -| -| -|
+| X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security SameSite| Pragma| Cache-Control|
+| medium | low | medium  | low | medium  | low | - | low| high| high| 
+
+| Chrome for Android | | | | | | | | | | |
+| ------------- | - | - | - | - | - | - | -| -| -| -|
+| X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy (same-origin, strict-origin, strict-origin-when-cross-origin) |Cookie security HttpOnly|Cookie security SameSite| Pragma| Cache-Control| 
+| medium | low | medium  | low | medium  | low | - | low| low| high| high|
+
+| Edge mobile | | | | | | | |
+| ------------- | - | - | - | - | - | - | -|
+| X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options| Strict-Transport-Security | Cookie security HttpOnly|Pragma| Cache-Control| 
+| medium | low| medium | low| medium  | low | high | high|
+
+| Firefox for Android | | | | | | | | | |
+| ------------- | - | - | - | - | - | - | -| -| -|
+| X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options| Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly| Pragma| Cache-Control| 
+| medium | low | medium | low| medium  | low | - | low| high| high|
+
+| Internet Explorer | | | | |
+| ------------- | - | - | - | - | 
+| X-Frame-Options | Strict-Transport-Security |Cookie security HttpOnly| Pragma| Cache-Control| 
+| medium | high | medium  | high | high | 
+
+| iOS Safari | | | | | | |
+| ------------- | - | - | - | - | - | - | 
+| X-XSS-Protection| CSP | X-Frame-Options| Strict-Transport-Security | Cookie security HttpOnly| Pragma| Cache-Control| 
+| medium | low| low| medium | low| high | high | 
