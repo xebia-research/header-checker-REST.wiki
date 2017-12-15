@@ -37,7 +37,7 @@ The scores for the headers is divide in four categories:
 | CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Pragma| Cache-Control|  
 | ------------- | - | - | - | - | - | - | -|
 
-| Safari | | | | | | |
-| ------------- | - | - | - | - | - | - |
+| Safari | | | | | | | |
+| ------------- | - | - | - | - | - | - | -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security |Cookie security HttpOnly|Pragma| Cache-Control|  
 | medium| low | medium| medium| low | low | high | high|
