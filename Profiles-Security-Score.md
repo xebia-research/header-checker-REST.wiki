@@ -13,29 +13,27 @@ The scores for the headers is divide in four categories:
 
 •	“high”, this means that the header needs to be in place and working else you have huge security issues.
 
-# Desktop
+# Desktop Profiles
 
 | Chrome | | | | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| -| -| -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Cookie security SameSite| Pragma| Cache-Control|  
 |medium | low | medium| low| medium| low | - | low| low|high | high|
 
-
-
 | Internet  Explorer | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| 
 |X-XSS-Protection| CSP(basic support) | X-Content-Type-Options| X-Frame-Options(SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security | Cookie security HttpOnly| Pragma| Cache-Control|  
-| ------------- | - | - | - | - | - | - | -| 
+| medium | low | medium| low | medium| low| high | high | 
 
 | Edge | | | | | | | |
 | ------------- | - | - | - | - | - | - | -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options | Strict-Transport-Security |Cookie security HttpOnly| Pragma| Cache-Control|  
-| ------------- | - | - | - | - | - | - | -|
+| medium | low | medium | low | medium | low | high  | high |
 
 | Firefox | | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| -|
 | CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Pragma| Cache-Control|  
-| ------------- | - | - | - | - | - | - | -|
+| high | low| medium | medium | low | - | low   | high |high  |
 
 | Safari | | | | | | | |
 | ------------- | - | - | - | - | - | - | -|
