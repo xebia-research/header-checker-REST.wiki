@@ -32,6 +32,6 @@ The headers that are in a profile show which headers could be supported and what
 | ------------- | - | - | - | - | - | - | -| -|
 | CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Pragma| Cache-Control|  
 
-| Safari | | | | | | |
-| ------------- | - | - | - | - | - | - |
+| Safari | | | | | | | |
+| ------------- | - | - | - | - | - | - | -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security |Cookie security HttpOnly|Pragma| Cache-Control|  
