@@ -18,7 +18,7 @@ The scores for the headers is divide in four categories:
 | Chrome | | | | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| -| -| -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Cookie security SameSite| Pragma| Cache-Control|  
-|medium | - | medium| low| low | medium | low | low| low|high | high|
+|medium | low | medium| low| medium| low | - | low| low|high | high|
 
 
 
