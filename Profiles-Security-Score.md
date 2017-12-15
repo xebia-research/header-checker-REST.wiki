@@ -33,7 +33,7 @@ The scores for the headers is divide in four categories:
 | Firefox | | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| -|
 | CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn,ALLOW-FROM) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security HttpOnly|Pragma| Cache-Control|  
-| high | low| medium | medium | low | - | low   | high |high  |
+| high | medium | low| medium | low | - | low   | high |high  |
 
 | Safari | | | | | | | |
 | ------------- | - | - | - | - | - | - | -|
