@@ -13,6 +13,11 @@ Profiles are going to be used by the analyzer which gets them from the database 
 
 The headers that are in a profile show which headers could be supported and what types of these headers are supported, that is show in brackets.
 
+
+### Warning:
+
+given new android and ios versions, the headers are constant on the move!!
+
 # Desktop
 
 | Chrome | | | | | | | | | | |
