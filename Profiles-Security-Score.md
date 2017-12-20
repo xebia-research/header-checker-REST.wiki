@@ -42,6 +42,11 @@ The scores for the headers is divide in four categories:
 
 # Mobile Profiles
 
+### Warning:
+
+given new android and ios versions, the headers are constant on the move!!
+
+
 | Android webview | | | | | | | | | |
 | ------------- | - | - | - | - | - | - | -| -| -|
 | X-XSS-Protection| CSP | X-Content-Type-Options| X-Frame-Options (SAMEORIGIn) | Strict-Transport-Security | Public Key Pinning| Referrer-Policy|Cookie security SameSite| Pragma| Cache-Control|
