@@ -2,6 +2,8 @@
 This header identifies the address of the webpage that linked to the resource being requested. By checking the referrer, the new webpage can see where the request originated from.
 In most cases that means that when an user clicks a hyperlink, the browser sends a request to the server holding the destination. The header is used for analytics, the Referrer-Policy header allows the user to specify when the browser will set a Referrer header.
 
+Besides the analytics part, the header also allows the server to disallow certain referer links to connect to the site.
+
 SHOULD IT BE USED?
 
 When the owner of a website wants to have a lot of data for analyze with regards to the visitors this header can be used. HOWEVER(!) it may not be in accord with, some, privacy policies since the user’s data is stored and they cannot (re)view it. 
