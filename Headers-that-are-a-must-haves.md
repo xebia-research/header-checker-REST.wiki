@@ -91,6 +91,8 @@ Public-Key-Pins header instruct browsers which certificate to trust. When a brow
 HOWEVER(!) it is a risky header as many things can go wrong. If one pins the wrong certificate, loses the keys or some other issues arises, it can easily lock users outside a site.  If you pin your site to one set of certificates and then have to deploy a new one, users who have seen the pin will be unable to access your site until the pin expires.
 -Because it's tricky to get right, HPKP is mostly used by a handful of high-profile, security-sensitive sites right now. If you decide to turn on HPKP, you should start with a very short max-age value and gradually increase it if you don't have any problems.
 
+GOOGLE STOPS SUPPORTING HPKP ON MARCH 2018
+
 Output:
 
 Public-Key-Pins: max-age=2592000; pin-sha256="E9CZ9INDbd+2eRQozYqqbQ2yXLVKB9+xcprMF+44U1g=";
@@ -112,3 +114,5 @@ https://content-security-policy.com/
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Public_Key_Pinning
 
 https://developers.google.com/web/updates/2015/09/HPKP-reporting-with-chrome-46
+
+https://www.sslcertificaten.nl/support/IIS_FAQ/IIS_-_Public_Key_Pinning_configureren
