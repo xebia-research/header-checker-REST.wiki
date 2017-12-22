@@ -1,5 +1,5 @@
 # Cross Site Scripting Protection (X-XSS)
-Chrome and IE have X-XSS-Protection, a header feature designed to defend against Cross Site Scripting.
+A header feature designed to defend against Cross Site Scripting.
 
 
 Output:
@@ -10,7 +10,7 @@ X-XSS-Protection: 1; mode=block
 
 
 # Content Security Policy (CSP)
-This is considered an improved version of the X-XSS-Protection header which adds another layer of security. With CSP you can define/whitelist content sources. ALL MAJOR BROWSERS offer full or partial support for CSP.
+This is considered an improved version of the X-XSS-Protection header which adds another layer of security. With CSP you can define/whitelist content sources. 
 Cannot prevent all XSS attacks, it will limit the impact of those that manage to break in.
 
 
@@ -45,7 +45,7 @@ Content-Security-Policy ‘one-of-the-above-directives’
 
 
 ## Browser Sniffing Protection( X-Content-Type-Options)
-X-Content-Type header prevent “MIME sniffing”, which is a feature in Internet Explorer and Google Chrome. It allows the browser to scan the content and respond away from what the header may instruct.
+X-Content-Type header prevent “MIME sniffing”. It allows the browser to scan the content and respond away from what the header may instruct.
 X-Content-Type-Options instruct browsers to set the content type as instructed and never detect the type their own.
 
 
@@ -57,8 +57,6 @@ X-Content-Type-Options nosniff
 
 ## Clickjacking Prevention (X-Frame-Options)
 X-Frame-Options header enables clickjacking prevention by disabling iframes on your site. Iframes can be used by hackers to mirror legitimate clicks for their own purposes, this header fully mitigates that risk.
-X-Frame-Options is supported by ALL MAJOR browsers.
-
 
 
 Output:
