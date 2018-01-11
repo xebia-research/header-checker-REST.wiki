@@ -7,6 +7,8 @@ Install docker:
 
 Install docker-compose:
 > https://docs.docker.com/compose/install/#install-compose
+
+Install PHP Artisan
 ***
 
 ## Setup host environment
@@ -16,15 +18,16 @@ Databases and configuration files are mapped to the host machine.
 ### Choose a directory and clone the project.
 > git clone https://github.com/xebia-research/header-checker-REST.git
 
-## Docker-compose
+### Change directory
+> cd /header-checker-REST
 
-### Change the .env.example.yml to .env
-> mv -f .env.example.yml .env
+> cd /resources
 
-### Run docker-compose pull
-> docker-compose pull
+##  Run environment setup
+> chmod u+x setup.sh
 
-### Start docker containers
-> docker-compose up -d
+
+> ./setup.sh
+
 
 
